@@ -1,0 +1,6 @@
+@miprimerapi_HostAddress = http://localhost:5160
+
+GET {{miprimerapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

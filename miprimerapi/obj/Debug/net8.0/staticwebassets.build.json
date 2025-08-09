@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "wzDUaObBhOh4zpUrxthTgIgVyj1Fz2I26YkEGN7y1VY=",
+  "Source": "ApiProyectoEstudiantes",
+  "BasePath": "_content/ApiProyectoEstudiantes",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
